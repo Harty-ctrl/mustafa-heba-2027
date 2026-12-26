@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حكايتنا | مصطفى وهبه</title>
+<style>
+:root{--bg:#100d12;--ink:#f8f0e8;--muted:#c9b9b9;--gold:#e6c58d;--rose:#c98291;--panel:#211923;--line:#604554}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.8}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 15% 0%,#62334666,transparent 45%),radial-gradient(ellipse at 90% 35%,#a4774a22,transparent 35%);z-index:-1}
+.wrap{width:min(1040px,calc(100% - 30px));margin:auto;padding:25px 0 60px}.top{text-align:center;padding:30px 10px 22px}.kicker{color:var(--gold);letter-spacing:2px;font-size:.9rem}.top h1{font-size:clamp(2rem,7vw,4.4rem);line-height:1.2;margin:14px 0;color:var(--gold)}.top p{color:var(--muted);max-width:680px;margin:8px auto}
+.card{background:linear-gradient(145deg,#2a202b,#1b151e);border:1px solid var(--line);border-radius:22px;padding:22px;margin:18px 0;box-shadow:0 18px 50px #0005}.card h2{margin:0 0 7px;color:var(--gold);font-size:1.35rem}.sub{margin:0 0 15px;color:var(--muted);font-size:.92rem}
+label{display:block;margin:13px 0 6px;color:#f1d9c1}input[type=text],textarea{width:100%;background:#130f16;border:1px solid #725363;border-radius:12px;padding:12px;color:#fff;font:inherit}textarea{min-height:100px;resize:vertical}input[type=file]{width:100%;background:#130f16;border:1px dashed #947183;border-radius:12px;padding:11px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:13px}.upload{background:#17121a;border:1px solid #59404f;border-radius:16px;padding:13px}.upload b{display:block;color:#f0d6bc;margin-bottom:3px}.upload small{display:block;color:var(--muted);margin-bottom:9px}.preview{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:12px}.thumb{position:relative}.thumb img{width:100%;height:125px;object-fit:cover;border-radius:10px;border:1px solid #684c5a}.thumb button{position:absolute;top:5px;left:5px;border:0;border-radius:20px;background:#542b3c;color:white;padding:4px 8px;cursor:pointer}
+button{font:inherit;font-weight:bold;border:0;border-radius:999px;padding:12px 20px;cursor:pointer}.primary{background:linear-gradient(120deg,#f1d7a8,#c78c70);color:#241720}.soft{background:#4a3342;color:#fff}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.status{color:var(--gold);min-height:28px;margin-top:10px}.tip{border-right:3px solid var(--rose);background:#352430;padding:10px 13px;border-radius:8px;color:#f6e9e7}.foot{text-align:center;color:var(--muted);font-size:.85rem;margin-top:30px}
+</style></head><body><main class="wrap">
+<header class="top"><div class="kicker">هدية من القلب • رأس السنة 2027</div><h1>حكايتنا بدأت سنة 2007</h1><p>مصطفى &amp; هبه جمال — عشرين سنة من الذكريات، ولسه الحكاية مكملة.</p></header>
+<section class="card"><h2>١. تفاصيل الحكاية والرسائل</h2><p class="sub">كتبت لك رسائل كبداية، وتقدر تعدّل أي كلمة قبل ما تنشر الموقع.</p>
+<label>عنوان البداية</label><input id="headline" type="text" value="من أول حكاية... وإنتوا أجمل حكاية">
+<label>كلام افتتاحي</label><textarea id="intro">في سنة 2007 بدأت حكاية مصطفى وهبه. يمكن محدش كان يعرف وقتها شكل السنين اللي جاية، لكن الأيام كتبت حكاية فيها مودة وبيت وذكريات وعيلة. والنهارده، وإحنا بنستقبل 2027، بنحتفل بكل لحظة جمعتكم وبكل الحلو اللي لسه جاي.</textarea>
+<label>رسالة مصطفى إلى هبه</label><textarea id="dadletter">يا هبه، يا رفيقة عمري وشريكة أيامي... من سنة 2007 وإنتِ جزء من كل تفصيلة حلوة في حياتي. عدّت سنين واتغيّرت حاجات كتير، لكن فضل وجودك ولمة بيتنا من أجمل النعم. شكرًا على كل يوم، وكل موقف، وكل ذكرى بنيناها سوا. ربنا يديمك في حياتي ويديم بينا المحبة والستر وراحة البال. كل سنة وإنتِ حبيبتي، وكل سنة وإحنا سوا.</textarea>
+<label>رسالة من ابنكم</label><textarea id="sonletter">ماما وبابا، يمكن أنا مش طرف في بداية الحكاية سنة 2007، لكن أنا من أجمل فصولها. شكرًا على البيت، وعلى الحب اللي كبرت وسطه، وعلى كل ذكرى جمعتنا. أتمنى السنة الجديدة تكون مليانة صحة وراحة وفرح، ونفضل دايمًا متجمعين حوالين بعض.</textarea>
+<label>العبارة الأخيرة</label><input id="closing" type="text" value="الحكاية بدأت من زمان... وأجمل فصولها لسه جاية ❤️">
+<label>التوقيع في آخر الموقع</label><input id="signature" type="text" value="بحبكم — ابنكم ❤️">
+</section>
+<section class="card"><h2>٢. الصور — ارفعها قبل النشر</h2><p class="sub">كل الصور اختيارية. اختار صور الطفولة وصور العيلة وصورتك وإنت صغير. هتشوف معاينة وتقدر تحذف أي صورة قبل إنشاء الموقع.</p>
+<div class="grid" id="uploads"></div>
+</section>
+<section class="card"><h2>٣. إنشاء الموقع النهائي</h2><p class="tip">لما تخلص تعديل الرسائل ورفع الصور، اضغط الزر. هينزل ملف واحد اسمه <b>index.html</b> جاهز للرفع على GitHub Pages.</p><div class="actions"><button class="primary" id="make">إنشاء وتنزيل الموقع ❤️</button><button class="soft" id="reset">مسح الصور المختارة</button></div><div class="status" id="status"></div></section>
+<footer class="foot">الصور لا تُرفع تلقائيًا. راجعها وتأكد من موافقة أصحابها قبل نشر الموقع للعامة.</footer>
+</main>
+<script>
+const groups=[
+ ['dad','صورة مصطفى وهو صغير','صورة أو أكثر من ذكريات بابا'],
+ ['mom','صورة هبه وهي صغيرة','صورة أو أكثر من ذكريات ماما'],
+ ['family','صور العيلة','لحظاتكم وصوركم مع بعض'],
+ ['son','صورتك وإنت صغير','صورة ليك عشان تظهر في مفاجأة ابنهم']
+];
+const store={dad:[],mom:[],family:[],son:[]};
+const uploads=document.getElementById('uploads'),status=document.getElementById('status');
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function buildInputs(){groups.forEach(([key,title,desc])=>{const box=document.createElement('div');box.className='upload';box.innerHTML=`<b>${title}</b><small>${desc}</small><input type="file" accept="image/*" multiple aria-label="${title}"><div class="preview"></div>`;const input=box.querySelector('input');input.addEventListener('change',async()=>{for(const f of [...input.files]){if(!f.type.startsWith('image/'))continue;try{store[key].push({src:await resize(f),caption:''})}catch(e){}}input.value='';render(key,box.querySelector('.preview'));status.textContent='اتضافت الصور للمعاينة. تقدر تحذف أي صورة.'});uploads.append(box);});}
+function resize(file){return new Promise((resolve,reject)=>{const r=new FileReader();r.onerror=reject;r.onload=()=>{const im=new Image();im.onerror=reject;im.onload=()=>{const s=Math.min(1,1600/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*s);c.height=Math.round(im.height*s);c.getContext('2d').drawImage(im,0,0,c.width,c.height);resolve(c.toDataURL('image/jpeg',.84))};im.src=r.result};r.readAsDataURL(file)})}
+function render(key,el){el.innerHTML='';store[key].forEach((p,i)=>{const d=document.createElement('div');d.className='thumb';d.innerHTML=`<img src="${p.src}" alt="معاينة"><button type="button" aria-label="حذف الصورة">×</button>`;d.querySelector('button').onclick=()=>{store[key].splice(i,1);render(key,el)};el.append(d)})}
+buildInputs();
+document.getElementById('reset').onclick=()=>{groups.forEach(([k])=>store[k]=[]);uploads.innerHTML='';buildInputs();status.textContent='اتمسحت الصور من المعاينة.'};
+document.getElementById('make').onclick=()=>{
+ const data={headline:headline.value,intro:intro.value,dadletter:dadletter.value,sonletter:sonletter.value,closing:closing.value,signature:signature.value,photos:store};
+ const json=JSON.stringify(data).replace(/</g,'\\u003c');
+ const final=`<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#100d12"><title>حكايتنا بدأت سنة 2007</title><style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% 0,#563044,#100d12 58%);color:#f8f0e8;font-family:Tahoma,Arial,sans-serif;line-height:1.9}.wrap{max-width:960px;margin:auto;padding:20px 16px 55px}.hero{min-height:88vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px 10px}.k{color:#e6c58d;letter-spacing:2px}.hero h1{font-size:clamp(2.5rem,8vw,5rem);line-height:1.2;color:#e6c58d;margin:14px 0}.names{font-size:1.4rem;color:#e7b9c4}.hero p{max-width:700px;color:#e8d9d7;font-size:1.15rem}.heart{font-size:2rem;color:#d68a9b}.nav{position:sticky;top:8px;z-index:3;display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:0 auto 20px}.nav a{color:#f8e7d4;text-decoration:none;background:#30222eeb;border:1px solid #65495a;border-radius:30px;padding:7px 13px;font-size:.9rem}.section{background:#211923ed;border:1px solid #604554;border-radius:22px;padding:clamp(18px,4vw,30px);margin:20px 0;box-shadow:0 18px 50px #0004}.section h2{text-align:center;color:#e6c58d;font-size:1.55rem;margin-top:0}.prose{white-space:pre-wrap;text-align:center;font-size:1.12rem;max-width:760px;margin:10px auto}.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}.photo{margin:0;background:#160f17;border:1px solid #614657;border-radius:15px;padding:9px}.photo img{width:100%;height:270px;object-fit:cover;border-radius:10px;display:block}.caption{text-align:center;color:#e9d4c7;padding:7px}.child{display:grid;grid-template-columns:minmax(130px,240px) 1fr;align-items:center;gap:22px}.child img{width:100%;max-height:280px;object-fit:cover;border-radius:16px;border:2px solid #b88c76}.child p{white-space:pre-wrap}.sign{text-align:center;padding:30px 10px 10px;color:#e6c58d;font-size:1.35rem}.small{text-align:center;color:#cbb9b9;font-size:.85rem}@media(max-width:600px){.child{grid-template-columns:1fr}.child img{max-width:230px;margin:auto}}
+</style></head><body><main class="wrap">
+<header class="hero"><div class="k">هدية رأس السنة • 2027</div><h1>حكايتنا<br>بدأت سنة 2007</h1><div class="names">مصطفى &amp; هبه جمال</div><h2 id="headline"></h2><p id="intro"></p><div class="heart">♥</div><div class="k">عشرين سنة من الحكاية والذكريات</div></header>
+<nav class="nav"><a href="#story">الحكاية</a><a href="#letter">رسالة مصطفى</a><a href="#family">صور العيلة</a><a href="#fromson">من ابنكم</a></nav>
+<section class="section" id="story"><h2>من سنة 2007 لحد النهارده</h2><p class="prose">فيه تواريخ بتعدّي، وفيه تواريخ بتفضل محفورة في القلب. 2007 كانت بداية حكاية، و2027 فرصة نفتكر قد إيه الذكريات اللي بنبنيها سوا غالية.</p><div class="gallery" id="early"></div></section>
+<section class="section" id="letter"><h2>إلى هبه... من مصطفى ❤️</h2><p class="prose" id="dadletter"></p><div class="gallery" id="parents"></div></section>
+<section class="section" id="family"><h2>أجمل حاجة في الحكاية: العيلة</h2><div class="gallery" id="familyphotos"></div></section>
+<section class="section" id="fromson"><h2>رسالة من ابنكم</h2><div class="child" id="childbox"></div><p class="prose" id="sonletter"></p></section>
+<section class="section"><h2>سنة جديدة وحكاية مكملة</h2><p class="prose" id="closing"></p><div class="sign" id="signature"></div><p class="small">كل سنة وأنتم مع بعض، وفي خير ومحبة ❤️</p></section>
+</main><script>
+const d=${json};
+for(const [id,key] of [['headline','headline'],['intro','intro'],['dadletter','dadletter'],['sonletter','sonletter'],['closing','closing'],['signature','signature']])document.getElementById(id).textContent=d[key];
+function gallery(id,arr){const el=document.getElementById(id);arr.forEach(p=>{const f=document.createElement('figure');f.className='photo';const im=document.createElement('img');im.src=p.src;im.alt='صورة من ذكريات العيلة';f.append(im);el.append(f)});if(!arr.length)el.style.display='none'}
+gallery('early',d.photos.dad);
+gallery('parents',d.photos.mom);
+gallery('familyphotos',d.photos.family);
+const cb=document.getElementById('childbox');
+if(d.photos.son.length){const im=document.createElement('img');im.src=d.photos.son[0].src;im.alt='صورة ابن العيلة وهو صغير';cb.append(im)}
+const p=document.createElement('p');p.textContent='أنا كمان جزء من الحكاية، ومن أجمل الحاجات في حياتي إني ابنكم.';cb.append(p);
+if(!d.photos.son.length)cb.style.display='block';
+<\/script></body></html>`;
+ const blob=new Blob([final],{type:'text/html;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='index.html';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);status.textContent='اتعمل الموقع! افتح index.html للمعاينة، وبعدها ارفعه على GitHub Pages.';
+};
+</script></body></html>
